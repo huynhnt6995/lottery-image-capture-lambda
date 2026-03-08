@@ -1,0 +1,23 @@
+{
+  "name": "lottery-capture-image-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda to capture screenshot and upload to WordPress",
+  "scripts": {
+    "dev": "serverless offline",
+    "deploy": "serverless deploy",
+    "deploy:prod": "serverless deploy --stage prod",
+    "invoke:local": "serverless invoke local --function capture",
+    "logs": "serverless logs --function capture --tail"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^133.0.0",
+    "puppeteer-core": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.145",
+    "@types/node": "^22.0.0",
+    "serverless": "^4.0.0",
+    "serverless-offline": "^14.4.0",
+    "typescript": "^5.6.0"
+  }
+}
